@@ -12,6 +12,14 @@ A real-time gesture recognition web application using MediaPipe Hands and Web Au
 - 🔊 Procedural audio feedback
 - 📊 Multiple canvas layers for clean rendering
 
+  ## How It Works
+
+1. Webcam captures live video stream.
+2. MediaPipe Hands detects hand landmarks.
+3. Gesture logic analyzes landmark positions.
+4. Detected gestures trigger audio feedback.
+5. Canvas renders visual output.
+
 ## 🛠️ Tech Stack
 - MediaPipe Hands (WebAssembly)
 - Canvas API
